@@ -2,7 +2,7 @@
   <rect x="1" y="1" width="998" height="338" rx="8" fill="#0D1117" stroke="#30363D"></rect>
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#8B949E">
     <text x="32" y="36">PATTERN OF LIFE // TRAILING 12 MONTHS &#183; UTC +01:00</text>
-    <text x="968" y="36" text-anchor="end">AS OF 2026-12-22</text>
+    <text x="968" y="36" text-anchor="end">AS OF 2026-12-23</text>
   </g>
   <line x1="32" y1="50" x2="968" y2="50" stroke="#30363D"></line>
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="2.4" fill="#6E7681">
@@ -11,35 +11,35 @@
   </g>
   <line x1="66" y1="262" x2="612" y2="262" stroke="#21262D"></line>
   <text x="56" y="266" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">0</text>
-  <line x1="66" y1="189.44" x2="612" y2="189.44" stroke="#21262D"></line>
-  <text x="56" y="193.44" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">20</text>
-  <line x1="66" y1="116.88" x2="612" y2="116.88" stroke="#21262D"></line>
-  <text x="56" y="120.88" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">40</text>
-  <rect x="69.88" y="153.16" width="15" height="108.84" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="92.63" y="167.67" width="15" height="94.33" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="115.38" y="251.12" width="15" height="10.88" fill="#7C6CFF" opacity="0.72"></rect>
+  <line x1="66" y1="192.67" x2="612" y2="192.67" stroke="#21262D"></line>
+  <text x="56" y="196.67" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">20</text>
+  <line x1="66" y1="123.33" x2="612" y2="123.33" stroke="#21262D"></line>
+  <text x="56" y="127.33" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">40</text>
+  <rect x="69.88" y="154.53" width="15" height="107.47" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="92.63" y="171.87" width="15" height="90.13" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="115.38" y="251.6" width="15" height="10.4" fill="#7C6CFF" opacity="0.72"></rect>
   <rect x="138.13" y="260" width="15" height="2" fill="#21262D"></rect>
   <rect x="160.88" y="260" width="15" height="2" fill="#21262D"></rect>
   <rect x="183.63" y="260" width="15" height="2" fill="#21262D"></rect>
   <rect x="206.38" y="260" width="15" height="2" fill="#21262D"></rect>
   <rect x="229.13" y="260" width="15" height="2" fill="#21262D"></rect>
-  <rect x="251.88" y="251.12" width="15" height="10.88" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="274.63" y="258.37" width="15" height="3.63" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="297.38" y="240.23" width="15" height="21.77" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="320.13" y="218.47" width="15" height="43.53" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="342.88" y="247.49" width="15" height="14.51" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="365.63" y="229.35" width="15" height="32.65" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="388.38" y="196.7" width="15" height="65.3" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="411.13" y="182.19" width="15" height="79.81" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="433.88" y="222.09" width="15" height="39.91" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="456.63" y="207.58" width="15" height="54.42" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="479.38" y="174.93" width="15" height="87.07" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="502.13" y="156.79" width="15" height="105.21" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="524.88" y="127.77" width="15" height="134.23" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="547.63" y="174.93" width="15" height="87.07" fill="#7C6CFF" opacity="0.72"></rect>
-  <rect x="570.38" y="109.63" width="15" height="152.37" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="251.88" y="251.6" width="15" height="10.4" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="274.63" y="258.53" width="15" height="3.47" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="297.38" y="241.2" width="15" height="20.8" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="320.13" y="220.4" width="15" height="41.6" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="342.88" y="248.13" width="15" height="13.87" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="365.63" y="230.8" width="15" height="31.2" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="388.38" y="199.6" width="15" height="62.4" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="411.13" y="185.73" width="15" height="76.27" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="433.88" y="223.87" width="15" height="38.13" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="456.63" y="210" width="15" height="52" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="479.38" y="178.8" width="15" height="83.2" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="502.13" y="161.47" width="15" height="100.53" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="524.88" y="133.73" width="15" height="128.27" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="547.63" y="178.8" width="15" height="83.2" fill="#7C6CFF" opacity="0.72"></rect>
+  <rect x="570.38" y="116.4" width="15" height="145.6" fill="#7C6CFF" opacity="0.72"></rect>
   <rect x="593.13" y="106" width="15" height="156" fill="#7C6CFF"></rect>
-  <text x="600.63" y="98" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#7C6CFF">43</text>
+  <text x="600.63" y="98" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#7C6CFF">45</text>
   <text x="77.38" y="282" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">00</text>
   <text x="213.88" y="282" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">06</text>
   <text x="350.38" y="282" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7681">12</text>
@@ -48,8 +48,8 @@
   <line x1="66" y1="262" x2="612" y2="262" stroke="#30363D"></line>
   <line x1="648" y1="66" x2="648" y2="286" stroke="#21262D"></line>
   <text x="676" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2" fill="#8B949E">COMMITS</text>
-  <text x="952" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#E6EDF3">489</text>
-  <text x="952" y="144" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#6E7681">PRIOR YEAR 18 &#183; <tspan fill="#7C6CFF">+2617%</tspan></text>
+  <text x="952" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#E6EDF3">492</text>
+  <text x="952" y="144" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#6E7681">PRIOR YEAR 18 &#183; <tspan fill="#7C6CFF">+2633%</tspan></text>
   <line x1="676" y1="156" x2="952" y2="156" stroke="#21262D"></line>
   <text x="676" y="177" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2" fill="#8B949E">PULL REQUESTS</text>
   <text x="952" y="179" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#E6EDF3">86</text>
